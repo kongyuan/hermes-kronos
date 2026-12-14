@@ -1,109 +1,109 @@
 {
-  "generated_at": "2026-12-11T13:42:53.324204",
+  "generated_at": "2026-12-14T12:29:23.372959",
   "model": "Kronos-small",
   "runtime": "GitHub Actions (CPU)",
   "pred_len": 5,
   "predictions": {
     "sz300623": {
       "name": "捷捷微电",
-      "last_close": 24.98,
-      "latest_date": "2026-12-11",
+      "last_close": 25.01,
+      "latest_date": "2026-12-14",
       "kline_count": 261,
       "forecast": [
         {
-          "date": "2026-12-14",
-          "open": 24.67,
-          "high": 25.38,
-          "low": 24.39,
-          "close": 25.02
-        },
-        {
           "date": "2026-12-15",
-          "open": 24.83,
-          "high": 25.6,
-          "low": 24.51,
-          "close": 25.32
+          "open": 24.92,
+          "high": 25.57,
+          "low": 24.8,
+          "close": 25.13
         },
         {
           "date": "2026-12-16",
-          "open": 25.36,
-          "high": 25.87,
-          "low": 24.97,
-          "close": 25.27
+          "open": 25.11,
+          "high": 25.46,
+          "low": 24.8,
+          "close": 24.94
         },
         {
           "date": "2026-12-17",
-          "open": 25.32,
-          "high": 25.94,
-          "low": 24.87,
-          "close": 25.45
+          "open": 24.98,
+          "high": 25.48,
+          "low": 24.71,
+          "close": 25.07
         },
         {
           "date": "2026-12-18",
-          "open": 25.53,
-          "high": 26.0,
-          "low": 25.24,
-          "close": 25.52
+          "open": 25.29,
+          "high": 25.99,
+          "low": 24.86,
+          "close": 25.56
+        },
+        {
+          "date": "2026-12-21",
+          "open": 25.52,
+          "high": 26.14,
+          "low": 25.12,
+          "close": 25.7
         }
       ],
       "summary": {
-        "pred_close": 25.52,
-        "pred_high": 26.0,
-        "pred_low": 24.39,
-        "change_pct": 2.16,
+        "pred_close": 25.7,
+        "pred_high": 26.14,
+        "pred_low": 24.71,
+        "change_pct": 2.76,
         "direction": "🟢看涨",
-        "volatility": 6.31
+        "volatility": 5.56
       }
     },
     "sh603501": {
       "name": "豪威集团",
-      "last_close": 73.57,
-      "latest_date": "2026-12-11",
+      "last_close": 73.68,
+      "latest_date": "2026-12-14",
       "kline_count": 261,
       "forecast": [
         {
-          "date": "2026-12-14",
-          "open": 73.75,
-          "high": 75.93,
-          "low": 72.83,
-          "close": 74.61
-        },
-        {
           "date": "2026-12-15",
-          "open": 74.99,
-          "high": 77.27,
-          "low": 73.85,
-          "close": 75.75
+          "open": 74.06,
+          "high": 75.86,
+          "low": 72.87,
+          "close": 74.4
         },
         {
           "date": "2026-12-16",
-          "open": 76.0,
-          "high": 77.89,
-          "low": 74.45,
-          "close": 76.02
+          "open": 74.69,
+          "high": 76.96,
+          "low": 73.38,
+          "close": 75.3
         },
         {
           "date": "2026-12-17",
-          "open": 76.23,
-          "high": 78.24,
-          "low": 74.72,
-          "close": 76.48
+          "open": 75.72,
+          "high": 78.28,
+          "low": 74.21,
+          "close": 76.34
         },
         {
           "date": "2026-12-18",
-          "open": 77.07,
-          "high": 79.99,
-          "low": 75.79,
-          "close": 77.7
+          "open": 76.92,
+          "high": 80.36,
+          "low": 75.9,
+          "close": 78.3
+        },
+        {
+          "date": "2026-12-21",
+          "open": 78.17,
+          "high": 80.41,
+          "low": 76.46,
+          "close": 78.77
         }
       ],
       "summary": {
-        "pred_close": 77.7,
-        "pred_high": 79.99,
-        "pred_low": 72.83,
-        "change_pct": 5.61,
+        "pred_close": 78.77,
+        "pred_high": 80.41,
+        "pred_low": 72.87,
+        "change_pct": 6.91,
         "direction": "🟢看涨",
-        "volatility": 9.21
+        "volatility": 9.57
       }
     }
   }
