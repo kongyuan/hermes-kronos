@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-17T04:42:05.972571",
+  "model": "Kronos-small",
+  "runtime": "GitHub Actions (CPU)",
+  "pred_len": 5,
+  "predictions": {
+    "sz300623": {
+      "name": "捷捷微电",
+      "last_close": 25.86,
+      "latest_date": "2026-12-17",
+      "kline_count": 261,
+      "forecast": [
+        {
+          "date": "2026-12-18",
+          "open": 25.55,
+          "high": 26.21,
+          "low": 25.39,
+          "close": 25.69
+        },
+        {
+          "date": "2026-12-21",
+          "open": 25.72,
+          "high": 26.07,
+          "low": 25.29,
+          "close": 25.39
+        },
+        {
+          "date": "2026-12-22",
+          "open": 25.32,
+          "high": 25.91,
+          "low": 24.92,
+          "close": 25.54
+        },
+        {
+          "date": "2026-12-23",
+          "open": 25.5,
+          "high": 26.02,
+          "low": 25.06,
+          "close": 25.3
+        },
+        {
+          "date": "2026-12-24",
+          "open": 25.42,
+          "high": 26.02,
+          "low": 25.18,
+          "close": 25.45
+        }
+      ],
+      "summary": {
+        "pred_close": 25.45,
+        "pred_high": 26.21,
+        "pred_low": 24.92,
+        "change_pct": -1.59,
+        "direction": "🔴看跌",
+        "volatility": 5.07
+      }
+    },
+    "sh603501": {
+      "name": "豪威集团",
+      "last_close": 83.16,
+      "latest_date": "2026-12-17",
+      "kline_count": 261,
+      "forecast": [
+        {
+          "date": "2026-12-18",
+          "open": 82.8,
+          "high": 84.87,
+          "low": 81.03,
+          "close": 82.73
+        },
+        {
+          "date": "2026-12-21",
+          "open": 83.34,
+          "high": 85.05,
+          "low": 81.76,
+          "close": 83.32
+        },
+        {
+          "date": "2026-12-22",
+          "open": 83.4,
+          "high": 85.43,
+          "low": 81.93,
+          "close": 83.84
+        },
+        {
+          "date": "2026-12-23",
+          "open": 83.81,
+          "high": 85.1,
+          "low": 82.35,
+          "close": 83.38
+        },
+        {
+          "date": "2026-12-24",
+          "open": 83.45,
+          "high": 85.8,
+          "low": 82.58,
+          "close": 84.66
+        }
+      ],
+      "summary": {
+        "pred_close": 84.66,
+        "pred_high": 85.8,
+        "pred_low": 81.03,
+        "change_pct": 1.8,
+        "direction": "🟢看涨",
+        "volatility": 5.63
+      }
+    }
+  }
+}
