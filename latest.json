@@ -1,109 +1,109 @@
 {
-  "generated_at": "2026-12-23T04:49:37.972551",
+  "generated_at": "2026-12-24T04:55:15.648446",
   "model": "Kronos-small",
   "runtime": "GitHub Actions (CPU)",
   "pred_len": 5,
   "predictions": {
     "sz300623": {
       "name": "捷捷微电",
-      "last_close": 24.96,
-      "latest_date": "2026-12-23",
+      "last_close": 24.74,
+      "latest_date": "2026-12-24",
       "kline_count": 261,
       "forecast": [
         {
-          "date": "2026-12-24",
-          "open": 24.9,
-          "high": 25.29,
-          "low": 24.8,
-          "close": 24.94
-        },
-        {
           "date": "2026-12-25",
-          "open": 25.02,
-          "high": 25.31,
-          "low": 24.71,
-          "close": 24.82
+          "open": 24.61,
+          "high": 25.09,
+          "low": 24.49,
+          "close": 24.69
         },
         {
           "date": "2026-12-28",
-          "open": 24.95,
-          "high": 25.16,
-          "low": 24.42,
-          "close": 24.44
+          "open": 24.82,
+          "high": 25.2,
+          "low": 24.44,
+          "close": 24.55
         },
         {
           "date": "2026-12-29",
-          "open": 24.57,
-          "high": 24.89,
-          "low": 24.33,
-          "close": 24.43
+          "open": 24.73,
+          "high": 25.16,
+          "low": 24.44,
+          "close": 24.53
         },
         {
           "date": "2026-12-30",
-          "open": 24.48,
-          "high": 25.05,
-          "low": 24.36,
-          "close": 24.6
+          "open": 24.61,
+          "high": 24.88,
+          "low": 24.35,
+          "close": 24.41
+        },
+        {
+          "date": "2026-12-31",
+          "open": 24.37,
+          "high": 25.29,
+          "low": 24.39,
+          "close": 24.97
         }
       ],
       "summary": {
-        "pred_close": 24.6,
-        "pred_high": 25.31,
-        "pred_low": 24.33,
-        "change_pct": -1.44,
-        "direction": "🔴看跌",
-        "volatility": 3.98
+        "pred_close": 24.97,
+        "pred_high": 25.29,
+        "pred_low": 24.35,
+        "change_pct": 0.93,
+        "direction": "🟢看涨",
+        "volatility": 3.76
       }
     },
     "sh603501": {
       "name": "豪威集团",
-      "last_close": 80.64,
-      "latest_date": "2026-12-23",
+      "last_close": 80.42,
+      "latest_date": "2026-12-24",
       "kline_count": 261,
       "forecast": [
         {
-          "date": "2026-12-24",
-          "open": 81.46,
-          "high": 83.0,
-          "low": 79.82,
-          "close": 81.27
-        },
-        {
           "date": "2026-12-25",
-          "open": 82.29,
-          "high": 84.39,
-          "low": 79.81,
-          "close": 82.65
+          "open": 80.43,
+          "high": 82.21,
+          "low": 79.0,
+          "close": 79.97
         },
         {
           "date": "2026-12-28",
-          "open": 83.44,
-          "high": 85.52,
-          "low": 81.03,
-          "close": 82.11
+          "open": 81.0,
+          "high": 82.08,
+          "low": 78.58,
+          "close": 79.28
         },
         {
           "date": "2026-12-29",
-          "open": 82.76,
-          "high": 84.08,
-          "low": 81.77,
-          "close": 82.85
+          "open": 80.1,
+          "high": 81.61,
+          "low": 78.78,
+          "close": 79.98
         },
         {
           "date": "2026-12-30",
-          "open": 83.45,
-          "high": 85.24,
-          "low": 82.35,
-          "close": 83.53
+          "open": 80.34,
+          "high": 82.02,
+          "low": 79.5,
+          "close": 80.91
+        },
+        {
+          "date": "2026-12-31",
+          "open": 81.47,
+          "high": 83.24,
+          "low": 80.19,
+          "close": 81.48
         }
       ],
       "summary": {
-        "pred_close": 83.53,
-        "pred_high": 85.52,
-        "pred_low": 79.81,
-        "change_pct": 3.58,
+        "pred_close": 81.48,
+        "pred_high": 83.24,
+        "pred_low": 78.58,
+        "change_pct": 1.32,
         "direction": "🟢看涨",
-        "volatility": 6.84
+        "volatility": 5.72
       }
     }
   }
